@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Toko</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <h1 class="logo">Mini Toko</h1>
+        <button id="reset" class="reset">reset</button>
+        <div class="keranjang">keranjang (<span id="jumlah">0</span>)</div>
+    </header>
+
+    <main class="kontainer"></main>
+
+    <section class="isi-keranjang">
+        <h2>isi keranjang</h2>
+        <ul id="daftar-keranjang"></ul>
+        <p>total: Rp <span id="total-harga">0</span></p>
+        <button id="btn-bayar" class="btn">Bayar via WhatsAPP</button>
+        <button id="btn-byr" class="btn">Metode Pembayaran</button>
+        <div id="daftar-metode" hidden>
+            <label><input type="radio" name="metode" value="Cash">Cash</label>
+            <label><input type="radio" name="metode" value="Dana">Dana</label>
+            <label><input type="radio" name="metode" value="Gopay">Gopay</label>
+        </div>
+
+        <button id="btn-bayar-sekarang" class="btn" hidden>Bayar Sekarang</button>
+    </section>
+
+    <p id="pesan" class="pesan" hidden></p>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

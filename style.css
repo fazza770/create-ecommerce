@@ -1,0 +1,97 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f6f5f3;
+}
+
+.navbar {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 14px 24px;
+    background: #ffffff;
+}
+
+.logo {
+    margin-right: 1122px;
+}
+
+.reset {
+    background: rgb(109, 109, 109);
+    color: lightgray;
+    padding: 2px 5px;
+    cursor: pointer;
+    border-radius: 2px;
+    border: none;
+    margin-right: 10px;
+}
+
+.reset:hover {
+    background:rgb(93, 92, 92);
+}
+
+.kontainer {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 24px;
+    display: grid;
+    flex-wrap: wrap;
+    gap: 16px;
+    grid-template-columns: repeat(4, minmax(0,1fr));
+    
+}
+
+.kartu {
+    background: #ffffff;
+    border: 1px solid #e4e1db;
+    border-radius: 12px;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.harga {
+    margin: auto 0 12px;
+    font-weight: bold;
+}
+
+.btn {
+    background: #e8552e;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    padding: 9px 16px;
+    cursor: pointer;
+    width: 100%;
+    white-space: nowrap;
+    margin-bottom: 10px;
+}
+
+.btn:hover {
+    background: #c8431f;
+}
+
+.pesan {
+    position: fixed;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 10px 20px;
+    border-radius: 10px;
+    color: #ffffff;
+    background: #1f2933;
+}
+
+.pesan.sukses {
+    background-color: #12805c;
+}
+
+.isi-keranjang {
+    background: white;
+    border-radius: 12px;
+    max-width: 968px;
+    margin: 0 auto 80px;
+    padding: 16px;
+}
+
